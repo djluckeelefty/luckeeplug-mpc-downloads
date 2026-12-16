@@ -37,3 +37,5 @@ Each versioned SDK ZIP contains **Gen 1 (ARMv7), Gen 2 (AArch64), Apple-signed a
 | [Voice of Luckee](https://luckeelefty.com/apps-plugins/mpc-edition/voice-of-luckee) | [1.4.3](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/voice-of-luckee-v1.4.3) | [ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/collection-2026-12-16-beta/VoiceofLuckee-1.4.3-mpc-sdk.zip) | [Preview](previews/VoiceofLuckee.webp) |
 
 Use supported hardware/firmware and follow the install instructions in each ZIP. Test in a new project first and move prior copies outside scan folders. These releases are public betas. Only verified, version-specific hardware records belong in `tested.json`; a download or software check is not hardware approval.
+
+The combined collection is the starting point for catalog readers. Individual release pages are kept for per-plugin notes and downloads.
