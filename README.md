@@ -8,6 +8,8 @@ Official public beta downloads from DJ Luckee Lefty: 23 plugins for compatible M
 
 Each versioned SDK ZIP contains **Gen 1 (ARMv7), Gen 2 (AArch64), Apple-signed and notarized Apple Silicon MPC Desktop VST2**, install instructions and the package’s original licenses and notices. Download the named asset, not GitHub’s auto-generated source archives. No proprietary source code is distributed here. Intel Mac, Windows, native VST3 and the separate MPC Plugin Manager are not part of this collection. The original website download flow is unchanged.
 
+**Build targets are not a hardware test list.** An exact release tested on MPC Live III is not restricted to it solely because it was the test device. See [Compatibility and hardware testing](COMPATIBILITY.md) for the distinction and the Manager’s separate Gen 2 target.
+
 ## Plugins
 
 | Plugin | Individual release | Combined release download | Official promo preview |
