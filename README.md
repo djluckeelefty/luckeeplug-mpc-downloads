@@ -42,6 +42,6 @@ The combined collection is the starting point for catalog readers. Individual re
 
 ## LP Plugin Manager · standalone utility
 
-[LP Plugin Manager 1.1.3 Public Beta](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/lp-plugin-manager-v1.1.3) is a separate download for **MPC Live III in Standalone mode on MPC OS 3.11**. Pair by QR code, then browse, install, update, or roll back LuckeePlug MPC Edition plugins. This is not a desktop app or a Gen 1 release. See the [official setup guide](https://luckeelefty.com/apps-plugins/mpc-edition/plugin-manager).
+[LP Plugin Manager 1.1.3 Public Beta](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/lp-plugin-manager-v1.1.3) is a separate download. Built for compatible 64-bit (Gen 2) MPC hardware running MPC OS 3.11 in Standalone mode with External Plugin Support enabled. Hardware-tested on MPC Live III; other Gen 2 models have not yet been verified. Pair by QR code, then browse, install, update, or roll back LuckeePlug MPC Edition plugins. This is not a desktop app or a Gen 1 release. See the [compatibility note](COMPATIBILITY.md) and the [official setup guide](https://luckeelefty.com/apps-plugins/mpc-edition/plugin-manager).
 
 ![Official LP Plugin Manager promo preview](previews/LPPluginManager.webp)
