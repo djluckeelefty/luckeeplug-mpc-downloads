@@ -39,3 +39,9 @@ Each versioned SDK ZIP contains **Gen 1 (ARMv7), Gen 2 (AArch64), Apple-signed a
 Use supported hardware/firmware and follow the install instructions in each ZIP. Test in a new project first and move prior copies outside scan folders. These releases are public betas. Only verified, version-specific hardware records belong in `tested.json`; a download or software check is not hardware approval.
 
 The combined collection is the starting point for catalog readers. Individual release pages are kept for per-plugin notes and downloads.
+
+## LP Plugin Manager · standalone utility
+
+[LP Plugin Manager 1.1.3 Public Beta](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/lp-plugin-manager-v1.1.3) is a separate download for **MPC Live III in Standalone mode on MPC OS 3.11**. Pair by QR code, then browse, install, update, or roll back LuckeePlug MPC Edition plugins. This is not a desktop app or a Gen 1 release. See the [official setup guide](https://luckeelefty.com/apps-plugins/mpc-edition/plugin-manager).
+
+![Official LP Plugin Manager promo preview](previews/LPPluginManager.webp)
