@@ -55,3 +55,4 @@ These are separate from the 23-plugin combined collection. Each ZIP includes ARM
 | Plugin | Public beta | Standalone download | Hardware tested |
 | --- | --- | --- | --- |
 | L Bass · Harmonic Bloom | [1.2.0](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/l-bass-v1.2.0) | [ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/l-bass-v1.2.0/L-Bass-1.2.0-mpc-sdk.zip) | MPC Live III |
+| LP Mod Console · Copper Sweep | [1.0.0](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/lp-mod-console-v1.0.0) | [ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/lp-mod-console-v1.0.0/LP-Mod-Console-1.0.0-mpc-sdk.zip) | MPC Live III |
