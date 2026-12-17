@@ -58,4 +58,6 @@ These are separate from the 23-plugin combined collection. Each ZIP includes ARM
 | LP Mod Console · Copper Sweep | [1.0.0](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/lp-mod-console-v1.0.0) | [ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/lp-mod-console-v1.0.0/LP-Mod-Console-1.0.0-mpc-sdk.zip) | MPC Live III |
 | L Saturator · Ice Tube | [1.1.0](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/l-saturator-v1.1.0) | [ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/l-saturator-v1.1.0/L-Saturator-1.1.0-mpc-sdk.zip) | MPC Live III |
 
+**L Saturator 1.1.0 desktop add-on:** [Apple Silicon MPC Desktop VST2 ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/l-saturator-v1.1.0/L-Saturator-1.1.0-macos-arm64-vst2.zip). This is separate from its Standalone ZIP and was tested in Akai MPC Desktop on Apple Silicon.
+
 The [L Saturator 1.0.7 public beta](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/l-saturator-v1.0.7), including its Apple Silicon MPC Desktop build, remains available above and in the unchanged collection.
