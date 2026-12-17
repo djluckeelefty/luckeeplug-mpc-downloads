@@ -47,3 +47,11 @@ The combined collection is the starting point for catalog readers. Individual re
 [LP Plugin Manager 1.1.3 Public Beta](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/lp-plugin-manager-v1.1.3) is a separate download. Built for compatible 64-bit (Gen 2) MPC hardware running MPC OS 3.11 in Standalone mode with External Plugin Support enabled. Hardware-tested on MPC Live III; other Gen 2 models have not yet been verified. Pair by QR code, then browse, install, update, or roll back LuckeePlug MPC Edition plugins. This is not a desktop app or a Gen 1 release. See the [compatibility note](COMPATIBILITY.md) and the [official setup guide](https://luckeelefty.com/apps-plugins/mpc-edition/plugin-manager).
 
 ![Official LP Plugin Manager promo preview](previews/LPPluginManager.webp)
+
+## Additional MPC Standalone releases
+
+These are separate from the 23-plugin combined collection. Each ZIP includes ARMv7 and AArch64 builds for compatible MPC Standalone hardware with External Plugin Support. Desktop versions are not included. MPC Live III was tested; the tested device is not an exclusive compatibility restriction.
+
+| Plugin | Public beta | Standalone download | Hardware tested |
+| --- | --- | --- | --- |
+| L Bass · Harmonic Bloom | [1.2.0](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/l-bass-v1.2.0) | [ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/l-bass-v1.2.0/L-Bass-1.2.0-mpc-sdk.zip) | MPC Live III |
