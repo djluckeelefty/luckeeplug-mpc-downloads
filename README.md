@@ -60,6 +60,8 @@ These are separate from the 23-plugin combined collection. Each ZIP includes ARM
 
 **L Bass 1.2.0 desktop add-on:** [Apple Silicon MPC Desktop VST2 ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/l-bass-v1.2.0/L-Bass-1.2.0-macos-arm64-vst2.zip), tested in Akai MPC Desktop on Apple Silicon.
 
+**LP Mod Console 1.0.0 desktop add-on:** [Apple Silicon MPC Desktop VST2 ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/lp-mod-console-v1.0.0/LP-Mod-Console-1.0.0-macos-arm64-vst2.zip), tested in Akai MPC Desktop on Apple Silicon.
+
 **L Saturator 1.1.0 desktop add-on:** [Apple Silicon MPC Desktop VST2 ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/l-saturator-v1.1.0/L-Saturator-1.1.0-macos-arm64-vst2.zip). This is separate from its Standalone ZIP and was tested in Akai MPC Desktop on Apple Silicon. The separate [Intel Mac MPC Desktop VST2 ZIP](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/download/l-saturator-v1.1.0/L-Saturator-1.1.0-macos-x86_64-vst2.zip) passed VST2 host testing under Rosetta; MPC Desktop on Intel hardware has not been tested.
 
 The [L Saturator 1.0.7 public beta](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/l-saturator-v1.0.7), including its Apple Silicon MPC Desktop build, remains available above and in the unchanged collection.
