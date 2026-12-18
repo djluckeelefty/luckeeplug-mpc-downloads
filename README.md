@@ -1,16 +1,18 @@
 # LuckeePlug · The Plug Series MPC Edition
 
-Official public beta downloads from DJ Luckee Lefty: 23 plugins for compatible MPC Standalone hardware and Akai MPC Desktop on Apple Silicon.
+Official public beta downloads from DJ Luckee Lefty for compatible MPC Standalone hardware and Akai MPC Desktop on Apple Silicon.
+
+**Current utility: [LP Plugin Manager 1.1.5 Public Beta](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/lp-plugin-manager-v1.1.5).** Update to 1.1.5 to see newly added plugins. Refresh Catalog alone in 1.1.3 or earlier will not show them.
 
 ![Official Master Luckee product preview](previews/MasterLuckee.webp)
 
-[Official plugin pages](https://luckeelefty.com/apps-plugins/mpc-edition) · [All current releases](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/collection-2026-12-16-beta) · [Support LuckeePlug](https://cash.app/$luckeelefty)
+[Official plugin pages](https://luckeelefty.com/apps-plugins/mpc-edition) · [December 16 collection (23 plugins)](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/collection-2026-12-16-beta) · [Support LuckeePlug](https://cash.app/$luckeelefty)
 
 Each versioned SDK ZIP contains **Gen 1 (ARMv7), Gen 2 (AArch64), Apple-signed and notarized Apple Silicon MPC Desktop VST2**, install instructions and the package’s original licenses and notices. Download the named asset, not GitHub’s auto-generated source archives. No proprietary source code is distributed here. Intel Mac, Windows, native VST3 and the separate MPC Plugin Manager are not part of this collection. The original website download flow is unchanged.
 
 **Build targets are not a hardware test list.** An exact release tested on MPC Live III is not restricted to it solely because it was the test device. See [Compatibility and hardware testing](COMPATIBILITY.md) for the distinction and the Manager’s separate Gen 2 target.
 
-## Plugins
+## December 16 collection snapshot
 
 | Plugin | Individual release | Combined release download | Official promo preview |
 | --- | --- | --- | --- |
@@ -44,7 +46,7 @@ The combined collection is the starting point for catalog readers. Individual re
 
 ## LP Plugin Manager · standalone utility
 
-[LP Plugin Manager 1.1.3 Public Beta](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/lp-plugin-manager-v1.1.3) is a separate download. Built for compatible 64-bit (Gen 2) MPC hardware running MPC OS 3.11 in Standalone mode with External Plugin Support enabled. Hardware-tested on MPC Live III; other Gen 2 models have not yet been verified. Pair by QR code, then browse, install, update, or roll back LuckeePlug MPC Edition plugins. This is not a desktop app or a Gen 1 release. See the [compatibility note](COMPATIBILITY.md) and the [official setup guide](https://luckeelefty.com/apps-plugins/mpc-edition/plugin-manager).
+[LP Plugin Manager 1.1.5 Public Beta](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/lp-plugin-manager-v1.1.5) is a separate download. Built for compatible 64-bit (Gen 2) MPC hardware running MPC OS 3.11 in Standalone mode with External Plugin Support enabled. MPC Live III: version 1.1.5 was confirmed to open and show all 25 catalog plugins. Other Gen 2 models have not been hardware-verified. Pair by QR code, then browse, install, update, or roll back LuckeePlug MPC Edition plugins. This is not a desktop app or a Gen 1 release. See the [compatibility note](COMPATIBILITY.md) and the [official setup guide](https://luckeelefty.com/apps-plugins/mpc-edition/plugin-manager).
 
 ![Official LP Plugin Manager promo preview](previews/LPPluginManager.webp)
 
