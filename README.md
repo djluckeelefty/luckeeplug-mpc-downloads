@@ -12,7 +12,7 @@ Versions and architecture coverage are specific to each actual public format. AS
 
 | Plugin | MPC Standalone | macOS VST2 | macOS VST3 | Master release |
 | --- | --- | --- | --- | --- |
-| [500 Rack Silver Strip](https://luckeelefty.com/apps-plugins/mpc-edition/500-rack) | 1.2.8 · ARM32, ARM64 | 1.2.8 · AS, Intel | 1.2.8 · AS, Intel | [Master ZIP release](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/500-rack-mpc-1.2.8_vst2-1.2.8_vst3-1.2.8-4be94b5eda36ca8f-master) |
+| [500 Rack Silver Strip](https://luckeelefty.com/apps-plugins/mpc-edition/500-rack) | 1.2.8 UI08 · ARM32, ARM64 | 1.2.8 UI08 · AS, Intel | 1.2.8 UI08 · AS, Intel | [Master ZIP release](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/500-rack-mpc-1.2.8-ui08_vst2-1.2.8-ui08_vst3-1.2.8-ui08-0b0b4fee9c0f23f0-master) |
 | [Analog Reel](https://luckeelefty.com/apps-plugins/mpc-edition/analog-reel) | 1.6.3 · ARM32, ARM64 | 1.6.3 · AS, Intel | 1.6.4 · AS, Intel | [Master ZIP release](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/analog-reel-mpc-1.6.3_vst2-1.6.3_vst3-1.6.4-a2698c26a64917de-master) |
 | [Channel Strip](https://luckeelefty.com/apps-plugins/mpc-edition/channel-strip) | 1.6.5 · ARM32, ARM64 | 1.6.5 · AS | 1.6.5 · AS, Intel | [Master ZIP release](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/channel-strip-mpc-1.6.5_vst2-1.6.5_vst3-1.6.5-61b5cf1d893bec5a-master) |
 | [Drum Bus Console](https://luckeelefty.com/apps-plugins/mpc-edition/drum-bus) | 1.1.2 · ARM32, ARM64 | 1.1.2 · AS | 1.2.0 · AS, Intel | [Master ZIP release](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/drum-bus-mpc-1.1.2_vst2-1.1.2_vst3-1.2.0-0aef14ac28c0e6d3-master) |
