@@ -6,6 +6,40 @@ Official public beta downloads from DJ Luckee Lefty. One master ZIP per currentl
 
 **Download the named Master ZIP**, not GitHub’s auto-generated source code archive. Extract the master ZIP, open START HERE and choose the nested package for your device/host. Read the original package’s installation instructions, licenses and notices. Do not install every included bundle, combine two versions, or leave duplicates in active scan folders. Back up the prior version and test in a new project.
 
+## ✨ ALL-NEW — LP Desktop Plugin Manager · 1.1.4 Build 49 · Free Public Beta
+
+**Your whole Mac plug-in collection. One powerful manager.** The completely revamped macOS app brings the LuckeePlug release library and installed plug-ins from third-party manufacturers together in one focused workspace. It is separate from the **LP Plugin Manager for MPC Standalone** listed in the master table below.
+
+**[Official desktop app page and setup guide](https://luckeelefty.com/apps-plugins/luckeeplug)** · **[Build 49 public beta release / download](https://github.com/djluckeelefty/luckeeplug-mpc-downloads/releases/tag/lp-desktop-plugin-manager-v1.1.4-build49-beta)** · Free, no email or payment required to download the app.
+
+| Feature | What it does |
+| --- | --- |
+| **Installed — your entire inventory** | Discover installed LuckeePlug and third-party VST2 and VST3 plug-ins in separate format tabs. Search by name, manufacturer or path; inspect version, architecture, bundle identity and artwork where available. Distinguish genuine duplicate candidates from different formats. |
+| **Library — LuckeePlug release library** | Browse current LuckeePlug releases by available formats and compatible architecture, see artwork, verify packages and install or update supported LuckeePlug plug-ins. Third-party downloads, updates and licensing remain with the original vendors. |
+| **Advanced Management — protect what matters** | Review a wider installed inventory, including supported Audio Units and AAX paths. Mark essentials protected and inspect duplicate candidates or conflicting copies. Protection, shared-shell and ambiguous records are respected; nothing is removed merely by opening the app. |
+| **Quarantine & recovery — clean up without losing control** | Move eligible plug-ins to recoverable quarantine, restore them when needed and review operation history. Scan + Rules can handle eligible exact same-path replacements; the older copy remains recoverable in Finder Trash. Permanent deletion is always manual. |
+| **Formats — distinct destinations** | Conventional desktop plug-in bundles and supported MPC Desktop packages use separate installation paths. This is a macOS app, not an installer for physical MPC Standalone hardware; the separate MPC Plugin Manager is still available. |
+| **Verified actions — know what's changing** | Inspect the selected plug-in, path and status before acting. Exact package checks, verification, rollback and operation history support recovery of eligible files. Close DAWs before modifying installed plug-ins. |
+
+### Scan first. Act deliberately.
+
+- **Scan Only:** refresh the installed inventory without moving or deleting plug-in files. Start here.
+- **Scan + Rules:** apply configured quarantine rules and eligible exact-path replacement handling. Review rules, protected plug-ins and any open hosts first.
+- Quarantine and Trash allow recovery. The app never empties Finder Trash or permanently deletes its contents. Finder's separate automatic cleanup setting is under your control. Preserve backups.
+
+### First-time setup
+
+1. Open `LP-Desktop-Plugin-Manager-1.1.4-Build49-Beta.dmg` and drag `LuckeePlug.app` into Applications. Quit and replace the original LuckeePlug desktop app if installed; the display name is now LP Desktop Plugin Manager and the original bundle identity and migration data are preserved.
+2. Open the app and run **Scan Only** in Advanced Management. Review the installed products, formats and paths.
+3. In **Advanced Management → Plugin Management**, select **Enable Plugin Management** when first needed. Approve the administrator request or background item in macOS System Settings, then choose **Test Secure Helper**; the helper should report Connected.
+4. Close DAWs, protect essentials and review rules before applying them, uninstalling eligible bundles or restoring items. Use the LP Library for verified compatible LuckeePlug releases.
+
+### Release and compatibility
+
+- macOS 14 or later; Universal Apple Silicon and Intel binary. Apple Silicon hardware testing was completed on MacBook Pro in the preceding Build 48; first-time Build 49 installation, helper enrollment, secure test and Scan Only flow were confirmed by the owner on MacBook Air. The Intel pathway was tested using Rosetta translation, not physical Intel hardware. No Windows version.
+- Developer ID signed, Apple-notarized and stapled DMG, verified. Size: 22,091,731 bytes (22.1 MB). SHA-256: `fff5e2a8f7d0bf0fa9fe1e0994dfb53c36694795b2998a4cac0086562bd709cc`.
+- This is a public beta, not a guarantee of every Mac, plug-in or host. Report issues via [Customer Support on the app page](https://luckeelefty.com/apps-plugins/luckeeplug), read the [Privacy Policy](https://luckeelefty.com/luckeeplug-privacy-policy), or [support development](https://cash.app/$luckeelefty) if you wish. No third-party installers or licenses are supplied.
+
 ## Current master downloads
 
 Versions and architecture coverage are specific to each actual public format. AS = Apple Silicon; Intel = Intel Mac; ARM32/ARM64 are native MPC builds. Actual hardware and firmware compatibility are separate from binary architecture. A blank format is not offered.
